@@ -15,7 +15,7 @@
 
 ---
 
-🎓 MCA Student at IIT Patna & IIIT Ranchi | 💻 Java Developeer | Aspiring IAM Analyst
+🎓 MCA Student at IIT Patna & IIIT Ranchi | 💻 Java Developer | IAM Analyst
 
 I'm Sunny Raj, a passionate software developer with a strong interest in building secure, scalable, and intelligent applications. I specialize in Java, Spring Boot, REST APIs, Microservices, SQL, and React, with a focus on backend engineering, application architecture, and performance optimization.
 
