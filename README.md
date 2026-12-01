@@ -1,27 +1,31 @@
-# 🚀 Sunny Raj
+<div align="center">
 
-<h3 align="center">Full-Stack Java Developer & IAM Analyst</h3>
-<h4 align="center">Building Secure, Scalable & Intelligent Applications 🔐</h4>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,50:203A43,100:2C5364&height=100&section=header&text=Sunny%20Raj&fontSize=50&fontColor=ffffff" />
 
----
+<br/>
 
-## 🙋‍♂️ About Me
+<a href="https://github.com/rajSunny5714">
+  <img src="https://img.shields.io/badge/Java_Developer-Backend_Engineering-orange?style=flat-square&logo=openjdk&logoColor=white" />
+</a>
+<a href="https://github.com/rajSunny5714">
+  <img src="https://img.shields.io/badge/Aspiring_IAM_Analyst-Application_Security-blue?style=flat-square&logo=okta&logoColor=white" />
+</a>
 
-I am currently working as a Programmer, building secure and scalable backend applications using Java, Spring Boot, REST APIs, SQL, JDBC, Microservices, and React.js. I enjoy solving complex backend challenges, designing efficient APIs, and developing reliable software that delivers business value.
-
-Alongside my professional experience, I am actively preparing for a career in Identity & Access Management (IAM) and Cybersecurity. I am strengthening my expertise in OAuth 2.0, SAML 2.0, authentication, authorization, secure application development, and cloud security, with the goal of building enterprise-grade identity and access solutions.
-
----
-
-## 💼 Work Experience
-
-### 🏢 Tata Consultancy Services (TCS)
-**Programmer**  
-📍 Noida, Uttar Pradesh, India | 🗓️ Jan 2025 – Present
-
-Developed 15+ scalable REST APIs using Java, Spring Boot, and SQL for product, inventory, order, and payment workflows. Improved performance by 25% through query optimization, indexing, N+1 resolution, and Redis caching, reducing database load by 30%.
+</div>
 
 ---
+
+🎓 MCA Student at IIT Patna & IIIT Ranchi | 💻 Java Developeer | Aspiring IAM Analyst
+
+I'm Sunny Raj, a passionate software developer with a strong interest in building secure, scalable, and intelligent applications. I specialize in Java, Spring Boot, REST APIs, Microservices, SQL, and React, with a focus on backend engineering, application architecture, and performance optimization.
+
+I'm also exploring AWS, Docker, Kubernetes, Redis, Kafka, and Generative AI to build modern, reliable, and intelligent software solutions.
+
+🌱 Currently Exploring: Microservices Architecture, System Design, Generative AI, OAuth 2.0, OpenID Connect, SAML 2.0, and Identity & Access Management.
+
+🔭 Building: Production-ready applications, AI-powered solutions, and secure backend systems.
+
+🤝 Open to: Collaborating on open-source projects, building innovative applications, and connecting with fellow developers.
 
 # 🛠️ Tech Stack
 
@@ -62,33 +66,42 @@ Developed 15+ scalable REST APIs using Java, Spring Boot, and SQL for product, i
 
 ---
 
-## 🎓 Education
+## 📊 GitHub Statistics
 
-### 🎓 Master of Computer Applications (MCA) | 2025 – 2027
-**Indian Institute of Technology Patna**  
-*(Hybrid Full Time Programme conducted in collaboration with IITP & IIITR)*
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rajSunny5714&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajSunny5714&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
 
-### 🎓 Bachelor of Computer Applications (BCA) | 2021 – 2024
-**B. R. Ambedkar Bihar University**  
-📊 Score: 75.8%
-
----
-
-# 🧠 Coding Profiles
-
-🔥 **LeetCode:** 350+ DSA Problems Solved  
-🔥 **DSA Practice:** 500+ Problems across multiple platforms  
-🔥 **Core CS:** DSA, OOPs, DBMS, OS, Networking
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=rajSunny5714&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
-# 🌐 Connect With Me
+## 🌍 Let's Connect
 
-- 🌐 Portfolio: https://new-portfolio-ivory-pi.vercel.app
-- 💼 LinkedIn: https://www.linkedin.com/in/sunny-raj-299401273
-- 🧠 LeetCode: https://leetcode.com/u/rjSunny1309
-- 📧 Email: sunnyraj13094@gmail.com
+<p align="center">
+  <a href="https://github.com/rajSunny5714">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/sunny-raj-299401273">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/rajSunny5714">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
+  <a href="https://x.com/sunnyraj_21">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
+  </a>
+</p>
 
 ---
+<p align="center">
+  ✨ "Great software is built with curiosity, consistency, and a passion for solving problems." 🚀
+</p>
 
-<h3 align="center">⭐ Always Learning | 🚀 Always Building | 🔐 Always Securing</h3>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,50:203A43,100:2C5364&height=45&section=footer" width="95%" />
+</p>
