@@ -69,12 +69,12 @@ I'm also exploring AWS, Docker, Kubernetes, Redis, Kafka, and Generative AI to b
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rajSunny5714&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajSunny5714&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=rajSunny5714&show_icons=true&theme=tokyonight&hide_border=true&hide=issues,contribs" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=rajSunny5714&layout=compact&theme=tokyonight&hide_border=true&hide=html,css" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=rajSunny5714&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=rajSunny5714&theme=tokyonight&hide_border=true&date_format=" />
 </p>
 
 ---
