@@ -17,15 +17,23 @@
 
 🎓 MCA Student at IIT Patna & IIIT Ranchi | 💻 Java Developer | IAM Analyst
 
-I'm Sunny Raj, a passionate software developer with a strong interest in building secure, scalable, and intelligent applications. I specialize in Java, Spring Boot, REST APIs, Microservices, SQL, and React, with a focus on backend engineering, application architecture, and performance optimization.
+I'm a passionate Java Full-Stack Developer and IAM / Cybersecurity Enthusiast with nearly 2 years of professional IT experience at Tata Consultancy Services (TCS). I enjoy building scalable applications, developing secure backend systems, and exploring intelligent solutions powered by AI.
 
-I'm also exploring AWS, Docker, Kubernetes, Redis, Kafka, and Generative AI to build modern, reliable, and intelligent software solutions.
+My primary focus is on Java, Spring Boot, REST APIs, Microservices, SQL, and React, with an interest in backend architecture, application security, and performance optimization.
 
-🌱 Currently Exploring: Microservices Architecture, System Design, Generative AI, OAuth 2.0, OpenID Connect, SAML 2.0, and Identity & Access Management.
+I'm also exploring cloud-native technologies and AI-driven development to build modern, reliable, and secure applications.
 
-🔭 Building: Production-ready applications, AI-powered solutions, and secure backend systems.
+🚀 What I'm Working On
 
-🤝 Open to: Collaborating on open-source projects, building innovative applications, and connecting with fellow developers.
+🔭 Building: Production-ready applications, Spring Boot Microservices, and AI-powered solutions.
+
+🌱 Exploring: System Design, Microservices Architecture, AWS, Generative AI, Agentic AI, and Multi-Agent Systems.
+
+🔐 Learning: Identity & Access Management (IAM), Microsoft Entra ID, Active Directory, Okta, SailPoint, OAuth 2.0, OIDC, and SAML 2.0.
+
+🤖 Interested In: LLMs, LangChain, AI integration with Java, and intelligent automation.
+
+🤝 Open To: Open-source collaborations, innovative projects, and opportunities to connect with developers.
 
 # 🛠️ Tech Stack
 
